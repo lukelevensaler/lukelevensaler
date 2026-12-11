@@ -1,5 +1,5 @@
 # Luke Levensaler
-Student researcher and moonshot startup founder of The ConoWare Project (conowareproject.com).
+Student researcher and early-stage marine biotech founder. Also an open models enthusiast.
 
 # Contact
 * **Email:** lukelevensaler@gmail.com (personal) or levensalerl28@kua.org (school)

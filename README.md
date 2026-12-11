@@ -2,7 +2,7 @@
 Student researcher and early-stage marine biotech founder. Also an open models enthusiast.
 
 # Contact
-* **Email:** lukelevensaler@gmail.com (personal) or levensalerl28@kua.org (school)
+* **Email:** lukelevensaler@gmail.com
 * **LinkedIn:** https://www.linkedin.com/in/luke-levensaler-6b054b329/
 
 
